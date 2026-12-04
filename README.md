@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=Tawfeek%20Kamel&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20LLM%20Agents%20%7C%20RAG%20%26%20Computer%20Vision&descSize=18&descAlignY=60&animation=fadeIn" alt="Tawfeek Kamel Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=Tawfeek%20Kamel&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20LLM%20Agents%20%7C%20RAG%20%7C%20Computer%20Vision&descSize=18&descAlignY=60&animation=fadeIn" alt="Tawfeek Kamel Banner" width="100%" />
 </p>
 
 <!-- Animated Typing Tagline -->
@@ -142,16 +142,16 @@ class TawfeekKamel:
 ### 📈 GitHub Activity & Stats
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=tawfeekkamel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="Tawfeek's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tawfeekkamel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tawfeekkamel&theme=tokyonight" alt="Tawfeek's GitHub Profile Summary" width="100%" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tawfeekkamel&theme=tokyonight" alt="Tawfeek's GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tawfeekkamel&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=tawfeekkamel&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tawfeekkamel&theme=tokyo-night&bg_color=0d1117&color=e2e8f0&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
 </p>
 
 ---
